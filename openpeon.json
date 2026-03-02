@@ -1,0 +1,65 @@
+{
+  "cesp_version": "1.0",
+  "name": "claptrap",
+  "display_name": "Claptrap (Borderlands)",
+  "version": "1.0.0",
+  "description": "CL4P-TP general purpose robot sound effects from the Borderlands series",
+  "author": {
+    "name": "mpilat",
+    "github": "mpilat"
+  },
+  "license": "CC-BY-NC-4.0",
+  "language": "en",
+  "categories": {
+    "session.start": {
+      "sounds": [
+        { "file": "sounds/heyyy.mp3", "label": "Heyyy!" },
+        { "file": "sounds/and-open.mp3", "label": "And open!" },
+        { "file": "sounds/haha-i-am-alive.mp3", "label": "Haha, I am alive!" },
+        { "file": "sounds/you-made-it.mp3", "label": "You made it!" },
+        { "file": "sounds/i-will-defend-you-to-the-death-minion.mp3", "label": "I will defend you to the death, minion!" },
+        { "file": "sounds/wanna-hear-the-new-dubstep-song-i-wrote.mp3", "label": "Wanna hear the new dubstep song I wrote?" },
+        { "file": "sounds/i-have-no-new-jobs-for-you-your-eagerness-has-been-noted-however.mp3", "label": "No new jobs for you! Your eagerness has been noted" }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        { "file": "sounds/onward.mp3", "label": "Onward!" },
+        { "file": "sounds/haha.mp3", "label": "Haha!" },
+        { "file": "sounds/minion-roll-out.mp3", "label": "Minion, roll out!" },
+        { "file": "sounds/sickem-minion.mp3", "label": "Sic 'em, minion!" },
+        { "file": "sounds/vamanos-minion.mp3", "label": "Vamonos, minion!" },
+        { "file": "sounds/wubwubwub.mp3", "label": "Wubwubwub!" }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        { "file": "sounds/ewwww.mp3", "label": "Ewwww!" },
+        { "file": "sounds/ooow.mp3", "label": "Ooow!" },
+        { "file": "sounds/stairs-noooooooooooooooooooooooooooooooo.mp3", "label": "STAIRS! NOOOO!" },
+        { "file": "sounds/i-got-nothin.mp3", "label": "I got nothin'" },
+        { "file": "sounds/no-new-missions-sorry.mp3", "label": "No new missions, sorry" },
+        { "file": "sounds/oh-god-they-re-coming-out.mp3", "label": "Oh God! They're coming out!" },
+        { "file": "sounds/sad-and-lonely-sad-and-lonely.mp3", "label": "Sad and lonely, sad and lonely" },
+        { "file": "sounds/sorry-i-was-just-thinking-about-the-horrors-i-ve-seen-since-coming-to-pandora.mp3", "label": "Sorry, thinking about the horrors..." },
+        { "file": "sounds/i-m-just-gonna-go-ahead-and-cloak-now-you-can-t-hear-me-crying-if-i-cloak.mp3", "label": "Gonna cloak now, can't hear me crying!" },
+        { "file": "sounds/so-lonely.mp3", "label": "So lonely..." }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        { "file": "sounds/minion-your-master-needs-help.mp3", "label": "Minion, your master needs help!" },
+        { "file": "sounds/can-you-see-me-cause-i-can-t-see-you.mp3", "label": "Can you see me? I can't see you!" },
+        { "file": "sounds/over-here.mp3", "label": "Over here!" },
+        { "file": "sounds/this-way.mp3", "label": "This way!" },
+        { "file": "sounds/you-comin.mp3", "label": "You comin'?" },
+        { "file": "sounds/whenever-your-ready-buddy.mp3", "label": "Whenever you're ready, buddy" },
+        { "file": "sounds/cmon-minion.mp3", "label": "C'mon, minion!" },
+        { "file": "sounds/i-am-in-this-location.mp3", "label": "I am in this location!" },
+        { "file": "sounds/just-follow-the-silly-sound-of-my-voice.mp3", "label": "Follow the silly sound of my voice!" },
+        { "file": "sounds/lets-go-this-way.mp3", "label": "Let's go this way!" },
+        { "file": "sounds/this-a-way-minion.mp3", "label": "This-a-way, minion!" }
+      ]
+    }
+  }
+}
